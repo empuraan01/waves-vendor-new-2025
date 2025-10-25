@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "526316639835",
+    "project_id": "waves24-vendor",
+    "storage_bucket": "waves24-vendor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526316639835:android:291f14dfdaef3df1aa917e",
+        "android_client_info": {
+          "package_name": "com.waves.vendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "526316639835-3261qbfh1fkg7apvr8b9lqpn8tatcgdo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.waves.vendor",
+            "certificate_hash": "96e3b3389546efab7adb1b5e2ffb68a0bd2ea398"
+          }
+        },
+        {
+          "client_id": "526316639835-46ses286srvbopv5fkj7u4trufqn0t2s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.waves.vendor",
+            "certificate_hash": "1a1fbcfda958d383d1a45397210c11573a2e22f4"
+          }
+        },
+        {
+          "client_id": "526316639835-eq2o3frc0dpttkf21p3e91esesjm77j7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.waves.vendor",
+            "certificate_hash": "ad18a99e16b0d61317c7805843d6c9b35107e608"
+          }
+        },
+        {
+          "client_id": "526316639835-jarqb0jf7luib2fm1sc7t8mufb5bjko7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVLIno74NBRvhv7uLDD639WV7kuKaPTyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "526316639835-jarqb0jf7luib2fm1sc7t8mufb5bjko7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "526316639835-ambum2en05h2us3tdgpnd7cavo3leghv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wavesVendor"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
